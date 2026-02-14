@@ -1,0 +1,57 @@
+{
+  "default": {
+    "clinic": "default",
+    "brand": {
+      "name": "Consultório Super Saúde"
+    },
+    "qrUrl": "https://biooh.link/checkin",
+    "ticker": [
+      "Use o QR para check‑in e atualizar seus dados.",
+      "Anote 3 dúvidas para sua consulta.",
+      "Hidrate-se com pequenos goles."
+    ],
+    "items": [
+      {
+        "id": "s1",
+        "type": "imageText",
+        "duration": 16000,
+        "title": "Bem‑vindo(a)! A sua consulta começa agora",
+        "lead": "Use a espera para organizar sua saúde e aproveitar melhor o tempo com a equipe clínica.",
+        "bullets": [
+          "Atualize sintomas, histórico e medicamentos",
+          "Registre dúvidas importantes",
+          "Anote metas pessoais de saúde"
+        ],
+        "image": "https://images.unsplash.com/photo-1580281657527-47f249e8f5a2?q=80&w=1920&auto=format&fit=crop",
+        "alt": "Profissional de saúde acolhendo paciente",
+        "badge": "Check‑in"
+      },
+      {
+        "id": "v1",
+        "type": "video",
+        "duration": 25000,
+        "title": "Movimento & Longevidade",
+        "lead": "Seu corpo foi feito para se mover.",
+        "bullets": [
+          "150 min/semana de atividade moderada",
+          "Levante-se a cada 30–60 min"
+        ],
+        "src": "https://cdn.coverr.co/videos/coverr-a-cyclist-on-a-road-1518/1080p.mp4"
+      },
+      {
+        "id": "q1",
+        "type": "quiz",
+        "duration": 16000,
+        "question": "Diabetes sempre apresenta sintomas no início?",
+        "options": [
+          "Sim",
+          "Não"
+        ],
+        "answer": "Não",
+        "explain": "Muitas vezes é silenciosa — prevenção e rastreio são essenciais.",
+        "image": "https://images.unsplash.com/photo-1573883431205-98b5f10ae3c5?q=80&w=1920&auto=format&fit=crop",
+        "revealMs": 6000
+      }
+    ]
+  }
+}
